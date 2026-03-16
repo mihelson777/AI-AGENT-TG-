@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+*.session
+
+# Database
+data/bot.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Temp scripts
+fix_db.py
+login.py
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+
+# OS
+Thumbs.db
+.DS_Store
